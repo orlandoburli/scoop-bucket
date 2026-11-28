@@ -1,19 +1,19 @@
 {
-    "version": "0.36.0",
+    "version": "0.37.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/orlandoburli/apiary/releases/download/v0.36.0/apiary_0.36.0_windows_amd64.zip",
+            "url": "https://github.com/orlandoburli/apiary/releases/download/v0.37.0/apiary_0.37.0_windows_amd64.zip",
             "bin": [
                 "apiary.exe"
             ],
-            "hash": "b08ea9205510d1344a79a7f0c73686051ca2a7b056f091a956b9f09976c3e05d"
+            "hash": "457557499d46ef7acc831f73bb42aa891beb5c0fa7aeaee5f08914f56ef32308"
         },
         "arm64": {
-            "url": "https://github.com/orlandoburli/apiary/releases/download/v0.36.0/apiary_0.36.0_windows_arm64.zip",
+            "url": "https://github.com/orlandoburli/apiary/releases/download/v0.37.0/apiary_0.37.0_windows_arm64.zip",
             "bin": [
                 "apiary.exe"
             ],
-            "hash": "d5be1ae2065a3d7c462f6d9a0f10b5e61491448fcf39a0c24f0561398e48a323"
+            "hash": "6e0ef8b50573fa3ae05374e821a260abc0a11f9af650528a27b263d1eaeca78c"
         }
     },
     "homepage": "https://github.com/orlandoburli/apiary",
